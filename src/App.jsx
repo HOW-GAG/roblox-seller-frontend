@@ -56,7 +56,7 @@ function App() {
   const handleGenerateReply = async () => {
     setLoading(true);
     try {
-      const response = await fetch('https://roblox-seller-api.onrender.com', {
+      const response = await fetch('https://roblox-seller-api.onrender.com/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ customerMessage, tone })
